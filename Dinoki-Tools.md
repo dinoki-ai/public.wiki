@@ -312,4 +312,4 @@ Simple web fetching without JavaScript rendering.
 
 ---
 
-*Learn how to use these tools effectively in [[Chat Mode](https://claude.ai/chat/Chat-Mode)](Chat-Mode) or set up automation with [[Agent Mode](https://claude.ai/chat/Agent-Mode)](Agent-Mode).*
+*Learn how to use these tools effectively in [Chat Mode](https://claude.ai/chat/Chat-Mode) or set up automation with [Agent Mode](https://claude.ai/chat/Agent-Mode).*
