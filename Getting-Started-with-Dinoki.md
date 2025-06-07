@@ -1,5 +1,3 @@
-# Getting Started with Dinoki
-
 Welcome! This guide will help you install Dinoki and get your AI companion up and running.
 
 ## 📋 System Requirements
