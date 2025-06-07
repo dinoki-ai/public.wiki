@@ -13,7 +13,7 @@ Before installing, ensure your Mac meets these requirements:
 
 ### Step 1: Download Dinoki
 
-1. Visit the [[Releases page](https://github.com/dinoki-ai/public/releases)](https://github.com/dinoki-ai/public/releases)
+1. Visit the [Releases page](https://github.com/dinoki-ai/public/releases)
 2. Download the latest `.dmg` file
 3. **⚠️ IMPORTANT: Verify the download before opening**
 
@@ -40,7 +40,7 @@ Always verify the authenticity of your download:
 2. If macOS shows a security warning:
    - Go to **System Preferences > Privacy & Security**
    - Click **"Open Anyway"** next to the Dinoki message
-3. Dinoki will appear in your menu bar and a dinosaur companion will appear on your screen!
+3. Dinoki will appear in your menu bar, and a dinosaur companion will appear on your screen!
 
 ## 🎯 First Steps
 
@@ -70,7 +70,7 @@ Click the Dinoki icon in your menu bar to:
 
 ### Setting Up Ollama (Free, Local AI)
 
-1. Install Ollama from [[ollama.ai](https://ollama.ai/)](https://ollama.ai)
+1. Install Ollama from [ollama.ai](https://ollama.ai/)
 2. Open Terminal and run:
    ```bash
    ollama pull qwen3
@@ -97,15 +97,15 @@ Click the Dinoki icon in your menu bar to:
 ### Dinoki won't launch
 - Ensure you're running macOS 14.0+
 - Check Security & Privacy settings
-- Try downloading again and reverifying
+- Try downloading again and verifying again
 
 ### Character not visible
 - Check if hidden (Cmd+Shift+D)
-- Select correct screen in menu
+- Select the correct screen in the menu
 - Restart Dinoki
 
 ### Chat won't open
-- Ensure character is visible first
+- Ensure the character is visible first
 - Try clicking the chat bubble
 - Check for conflicting hotkey apps
 
@@ -114,4 +114,4 @@ Click the Dinoki icon in your menu bar to:
 You're all set!
 ---
 
-*Need help? Join our [[Discord community](https://discord.gg/dinoki)](https://discord.gg/dinoki) or [[report an issue](https://github.com/dinoki-ai/public/issues)](https://github.com/dinoki-ai/public/issues).*
+*Need help? Join our [Discord community](https://discord.gg/dinoki) or [report an issue](https://github.com/dinoki-ai/public/issues).*
