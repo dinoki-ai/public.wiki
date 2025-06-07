@@ -32,9 +32,9 @@ Dinoki prioritizes your privacy with flexible AI provider options:
 
 ## 🐛 Support & Community
 
-- [[Report Issues](https://github.com/dinoki-ai/public/issues)](https://github.com/dinoki-ai/public/issues)
-- [[Join Discord](https://discord.gg/dinoki)](https://discord.gg/dinoki)
-- [[Feature Requests](https://github.com/dinoki-ai/public/discussions)](https://github.com/dinoki-ai/public/discussions)
+- [Report Issues](https://github.com/dinoki-ai/public/issues)
+- [Join Discord](https://discord.gg/dinoki)
+- [Feature Requests](https://github.com/dinoki-ai/public/discussions)
 
 ---
 
