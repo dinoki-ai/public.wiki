@@ -1,5 +1,3 @@
-# Welcome to the Dinoki Wiki
-
 <p align="center">
   <img src="https://dinoki.ai/dinoki-logo.svg" alt="Dinoki Logo" width="200"/>
 </p>
