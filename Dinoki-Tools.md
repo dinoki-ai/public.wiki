@@ -24,6 +24,34 @@ Controls Dinoki's appearance and behavior on your desktop.
 
 ---
 
+## ⏰ Reminder Tool
+
+**Available in**: Chat & Agent Mode | **Premium Required**: Yes
+
+Create smart reminders and calendar events with natural language scheduling.
+
+### Features
+- Natural language date parsing
+- Integration with macOS Reminders app
+- Smart default scheduling (1 hour from now)
+- Calendar permissions management
+- Multiple reminder formats
+
+### Supported Time Formats
+- **Relative**: "in 30 minutes", "in 2 hours", "in 3 days"
+- **Specific**: "tomorrow at 2pm", "next Monday at 9am"
+- **Today**: "today at 5pm", "this evening"
+- **Time only**: "14:30", "2:30pm"
+
+### Example Usage
+```
+"Remind me to call mom in 2 hours"
+"Set a reminder for tomorrow at 2pm to finish the report"
+"Create a reminder for next Monday at 9am"
+```
+
+---
+
 ## 🌐 Web Search Tool
 
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
@@ -296,9 +324,67 @@ Simple web fetching without JavaScript rendering.
 - **Stock Tool** - Market data
 - **Crypto Tool** - Cryptocurrency
 - **Weather Tool** - Weather updates
+- **Reminder Tool** - Time management
 
 ### For Control
 - **Character Tool** - UI manipulation
+
+---
+
+## 🎯 Character Features
+
+### 🦕 Character Selection (Premium)
+Switch between multiple desktop companions:
+- **Dinoki** - The classic friendly dinosaur
+- **Tomatoboy** - A playful tomato character  
+- **Pigpig** - An adorable pig companion
+
+Access via: Menu Bar → Select Character
+
+### 🎮 Control Modes
+
+#### Default Mode
+- Dinoki roams autonomously with AI-driven behavior
+- Makes random decisions and movements
+- Reacts to environment and time of day
+
+#### Control Mode ⌨️
+- **Hotkey**: ⌘⇧K (customizable)
+- Take manual control using arrow keys:
+  - **←→** Move left/right
+  - **↑** Jump
+  - **↓** Sit down
+- Character becomes your controllable pet
+
+#### Character Mode (Experimental) 🤖
+- **Premium Feature** - AI-powered autonomous behavior
+- Dinoki acts independently with personality
+- Responds to interactions with custom behavior
+- Experimental feature for research purposes
+
+### ✨ Personality Customization (Premium)
+Customize how Dinoki behaves in Character Mode:
+
+#### General Behavior
+- Define Dinoki's core personality traits
+- Set mood tendencies and behavioral patterns
+- Customize reactions to different situations
+
+#### User Interactions
+- Configure responses to clicks and drags
+- Set double-click behavior
+- Define interaction acknowledgments
+
+Access via: Menu Bar → Character Mode Settings → Customize Personality...
+
+### ⌨️ Hotkey Customization
+Customize all keyboard shortcuts:
+- **Show/Hide Character** (Default: ⌘⇧D)
+- **Open Chat** (Default: ⌘⇧C)  
+- **Reset Chat** (Default: ⌘⇧R)
+- **Control Mode** (Default: ⌘⇧K)
+
+Access via: Menu Bar → Change Hotkeys... or ⌘,
 
 ---
 
@@ -312,4 +398,4 @@ Simple web fetching without JavaScript rendering.
 
 ---
 
-*Learn how to use these tools effectively in [Chat Mode](https://claude.ai/chat/Chat-Mode) or set up automation with [Agent Mode](https://claude.ai/chat/Agent-Mode).*
+*Learn how to use these tools effectively in [Chat Mode](https://claude.ai/chat/Chat-Mode) or set up automation with [Agent Mode](https://claude.ai/chat/Agent-Mode).* 
