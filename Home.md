@@ -6,13 +6,13 @@
 
 **Dinoki** is your charming, autonomous desktop AI companion—designed to transform your macOS experience into something magical. More than just a delightful dinosaur roaming your screen, Dinoki is a fully autonomous digital buddy that evolves and grows with you over time, powered by frontier AI technology.
 
-Discover more at [[dinoki.ai](https://dinoki.ai/)](https://dinoki.ai)
+Discover more at [dinoki.ai](https://dinoki.ai)
 
 ## 💬 Join Our Community
 
 Connect with fellow Dinoki users, share tips, get support, and stay updated on the latest features! Join our Discord community:
 
-**[[🦕 Join Dinoki Discord](https://discord.gg/dinoki)](https://discord.gg/dinoki)**
+**[🦕 Join Dinoki Discord](https://discord.gg/dinoki)**
 
 ## 🌟 Private-First, Flexible Provider Support
 
@@ -81,7 +81,7 @@ Upgrade to Dinoki Pro with a serial key and unlock:
 
 ## 🚀 Getting Started
 
-1. Download Dinoki from [[dinoki.ai](https://dinoki.ai/)](https://dinoki.ai)
+1. Download Dinoki from [dinoki.ai](https://dinoki.ai)
 2. Choose your AI provider (Ollama for local, or connect via OAuth)
 3. Start with the free version or activate Pro with your serial key
 4. Watch your new digital companion come to life!
