@@ -1,19 +1,23 @@
+
+# 🧰 Dinoki Tools Overview
+
 Dinoki's power comes from its comprehensive suite of tools. These tools enable both Chat Mode interactions and Agent Mode automation.
 
 > **Note**: All tools except character control require a Premium license.
 
-## 🎮 Character Control Tool
+---
 
+## 🎮 Character Control Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: No
 
 Controls Dinoki's appearance and behavior on your desktop.
 
 ### Capabilities
-- **show_caption** - Display message bubbles above character
-- **show/hide** - Toggle character visibility
-- **switch_character** - Change between Dinoki, Tomatoboy, and Pigpig
-- **toggle_control_mode** - Enable keyboard control (arrow keys)
-- **quit** - Exit the application
+- `show_caption` — Display message bubbles above character
+- `show` / `hide` — Toggle character visibility
+- `switch_character` — Change between Dinoki, Tomatoboy, and Pigpig
+- `toggle_control_mode` — Enable keyboard control (arrow keys)
+- `quit` — Exit the application
 
 ### Example Usage
 ```
@@ -24,24 +28,65 @@ Controls Dinoki's appearance and behavior on your desktop.
 
 ---
 
-## ⏰ Reminder Tool
+## 📬 Gmail Tools  
+**Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
+Automate Gmail tasks natively from your desktop.
+
+### Features
+- Read inbox threads
+- Draft and send emails
+- Apply and manage labels
+- Auto-reply to messages
+- Gmail OAuth integration (secure and local)
+
+### Example Usage
+```
+"Read my latest emails"
+"Label all unread threads as 'Work'"
+"Reply to John's email with 'Thanks, I'll take a look'"
+```
+
+---
+
+## 💬 Slack Tools  
+**Available in**: Chat & Agent Mode | **Premium Required**: Yes
+
+Native Slack integration to automate your workspace.
+
+### Features
+- Send messages
+- React to Slack messages
+- Auto-reply to threads
+- Create and manage reminders
+- Slack OAuth integration
+
+### Example Usage
+```
+"Send a message to #general saying 'Morning everyone!'"
+"Remind me in 2 hours to check back with Sarah"
+"React to the last message in #dev with a thumbs up"
+```
+
+---
+
+## ⏰ Reminder Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
 Create smart reminders and calendar events with natural language scheduling.
 
 ### Features
 - Natural language date parsing
-- Integration with macOS Reminders app
-- Smart default scheduling (1 hour from now)
-- Calendar permissions management
+- Integration with macOS Reminders
+- Smart default scheduling
+- Calendar permissions handling
 - Multiple reminder formats
 
 ### Supported Time Formats
-- **Relative**: "in 30 minutes", "in 2 hours", "in 3 days"
-- **Specific**: "tomorrow at 2pm", "next Monday at 9am"
-- **Today**: "today at 5pm", "this evening"
-- **Time only**: "14:30", "2:30pm"
+- Relative: `in 30 minutes`, `in 2 hours`
+- Specific: `tomorrow at 2pm`, `next Monday at 9am`
+- Today: `today at 5pm`, `this evening`
+- Time only: `14:30`, `2:30pm`
 
 ### Example Usage
 ```
@@ -52,24 +97,23 @@ Create smart reminders and calendar events with natural language scheduling.
 
 ---
 
-## 🌐 Web Search Tool
-
+## 🌐 Web Search Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
 AI-optimized web search with deep content extraction capabilities.
 
 ### Features
-- Multiple search engines (DuckDuckGo, Google, Bing, Brave)
-- Deep search mode - follows links for full content
-- Smart content extraction
-- Result ranking by relevance
-- Date filtering options
+- Multiple search engines (DuckDuckGo, Google, etc.)
+- Deep search mode
+- Smart article extraction
+- Result ranking
+- Date filtering
 
 ### Parameters
-- `query` - Search terms
-- `deep_search` - Follow links for full content
-- `max_results` - Number of results (default: 10)
-- `content_type` - general, news, academic, technical, product
+- `query`
+- `deep_search`
+- `max_results`
+- `content_type`: `general`, `news`, `academic`, `technical`, `product`
 
 ### Example Usage
 ```
@@ -80,24 +124,20 @@ AI-optimized web search with deep content extraction capabilities.
 
 ---
 
-## 🌍 Browser Tool
-
+## 🌍 Browser Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
 JavaScript-enabled web scraping and content extraction.
 
 ### Capabilities
-- Fetch web pages with JavaScript rendering
-- Wait for dynamic content loading
-- Execute custom JavaScript
-- Take screenshots
-- Extract structured data
-- Smart article extraction
+- Full page rendering
+- Screenshot support
+- Form detection
+- Custom JavaScript
+- Structured data extraction
 
 ### Features
 - Ad blocking
-- Multiple extraction modes
-- Form detection
 - Link analysis
 - Cookie handling
 
@@ -110,24 +150,17 @@ JavaScript-enabled web scraping and content extraction.
 
 ---
 
-## 💾 Save File Tool
-
+## 💾 Save File Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
 Save content to files in your Downloads folder.
 
-### Supported Formats
-- **Text** (.txt) - Plain text files
-- **Markdown** (.md) - Formatted documents
-- **JSON** (.json) - Structured data
-- **HTML** (.html) - Web pages
-- **CSV** (.csv) - Spreadsheet data
-- **XML** (.xml) - XML documents
-- **Log** (.log) - Log files
+### Formats Supported
+- `.txt`, `.md`, `.json`, `.html`, `.csv`, `.xml`, `.log`
 
 ### Features
-- Automatic filename generation
-- Append to existing files
+- Auto file naming
+- Append support
 - Format conversion
 - Metadata preservation
 
@@ -140,54 +173,38 @@ Save content to files in your Downloads folder.
 
 ---
 
-## 📈 Stock Tool
-
+## 📈 Stock Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
-Real-time stock market data and analysis.
+Real-time stock data and financial performance.
 
 ### Data Provided
-- Current price and changes
-- Day/Week/Month/Year performance
-- Volume and market cap
+- Price, % change
+- Volume, market cap
 - 52-week high/low
-- P/E ratio and dividends
+- Dividend, P/E
 - Pre/Post market data
-
-### Features
-- Real-time quotes
-- Historical data
-- Market hours detection
-- Multiple exchanges
 
 ### Example Usage
 ```
 "Get AAPL stock price"
-"Show me Tesla's performance this week"
+"Show Tesla's performance this week"
 "Check Microsoft's dividend yield"
 ```
 
 ---
 
-## 💰 Crypto Tool
-
+## 💰 Crypto Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
-Cryptocurrency price tracking and information.
+Cryptocurrency insights and market data.
 
 ### Capabilities
-- Current prices in multiple currencies
-- 24h/7d/30d price changes
-- Market cap and volume
-- Supply information
-- All-time high/low data
-- Project descriptions
-
-### Supported Queries
-- Symbol lookup (BTC, ETH, etc.)
-- Full names (Bitcoin, Ethereum)
-- Price conversions
-- Market rankings
+- Multi-currency prices
+- 24h, 7d, 30d change
+- Market cap, volume, supply
+- ATH/ATL info
+- Project summaries
 
 ### Example Usage
 ```
@@ -198,26 +215,17 @@ Cryptocurrency price tracking and information.
 
 ---
 
-## ☀️ Weather Tool
-
+## ☀️ Weather Tool  
 **Available in**: Chat & Agent Mode | **Premium Required**: Yes
 
-Local weather information and forecasts.
+Local weather and forecast info.
 
-### Information Provided
+### Information
 - Current conditions
-- Temperature (actual/feels like)
-- Humidity and pressure
-- Wind speed and direction
-- Visibility
-- Sunrise/sunset times
-- Weather descriptions
-
-### Features
-- Automatic location detection
-- Multiple temperature units
-- Real-time updates
-- Weather alerts
+- Temp (real & feels like)
+- Humidity, wind, pressure
+- Sunrise/sunset
+- Alerts and forecasts
 
 ### Example Usage
 ```
@@ -228,56 +236,35 @@ Local weather information and forecasts.
 
 ---
 
-## 🔧 API Tool
-
+## 🔧 API Tool  
 **Available in**: Agent Mode | **Premium Required**: Yes
 
-Generic HTTP API client for any REST endpoint.
+Flexible HTTP client for custom REST endpoints.
 
 ### Capabilities
-- All HTTP methods (GET, POST, PUT, DELETE, etc.)
-- Custom headers
-- Authentication (Bearer, Basic, API Key)
+- GET, POST, PUT, DELETE
+- Custom headers and auth
 - Request body support
 - Response parsing
-- Timeout configuration
-
-### Use Cases
-- API testing
-- Webhook triggers
-- Data fetching
-- Service monitoring
 
 ### Example Usage
 ```
 "Make a GET request to api.example.com/status"
 "POST this JSON data to my webhook"
-"Check if the API endpoint is responding"
+"Check if the API is responding"
 ```
 
 ---
 
-## 🌐 CURL Tool
-
+## 🌐 CURL Tool  
 **Available in**: Agent Mode | **Premium Required**: Yes
 
-Advanced HTTP debugging and testing tool.
+Advanced HTTP request tool with full diagnostics.
 
 ### Features
-- Full request/response details
-- Redirect following
-- SSL verification options
-- Performance metrics
-- Header inspection
-- Multiple auth methods
-- Verbose debugging output
-
-### Capabilities
-- Localhost testing
-- Cookie handling
-- Custom user agents
-- Proxy support
-- Request timing
+- Verbose debug output
+- SSL and redirect support
+- Localhost and proxy testing
 
 ### Example Usage
 ```
@@ -288,114 +275,39 @@ Advanced HTTP debugging and testing tool.
 
 ---
 
-## 🛠️ Web Tool
-
+## 🛠️ Web Tool  
 **Available in**: Agent Mode | **Premium Required**: Yes
 
-Simple web fetching without JavaScript rendering.
+Quick, lightweight HTML fetching tool.
 
 ### Use Cases
-- Quick HTML fetching
-- API responses
+- API endpoints
 - Static content
-- Lightweight operations
-
-### When to Use
-- When JavaScript rendering isn't needed
-- For faster response times
-- For simple HTML parsing
-- For API endpoints
+- Simple websites
 
 ---
 
 ## 🔍 Tool Selection Guide
 
-### For Web Content
-- **Search Tool** - Finding information
-- **Browser Tool** - JavaScript-heavy sites
-- **Web Tool** - Simple HTML fetching
+**Web Content**  
+- Search Tool — General purpose discovery  
+- Browser Tool — JS-heavy websites  
+- Web Tool — Simple HTML fetch
 
-### For Data
-- **API Tool** - REST API calls
-- **CURL Tool** - HTTP debugging
-- **Save File Tool** - Data persistence
+**Data**  
+- API Tool — For structured APIs  
+- CURL Tool — For debugging  
+- Save File Tool — For writing to disk
 
-### For Information
-- **Stock Tool** - Market data
-- **Crypto Tool** - Cryptocurrency
-- **Weather Tool** - Weather updates
-- **Reminder Tool** - Time management
+**Information**  
+- Stock Tool — Financial markets  
+- Crypto Tool — Digital currencies  
+- Weather Tool — Local forecast  
+- Reminder Tool — Time-based tasks
 
-### For Control
-- **Character Tool** - UI manipulation
-
----
-
-## 🎯 Character Features
-
-### 🦕 Character Selection (Premium)
-Switch between multiple desktop companions:
-- **Dinoki** - The classic friendly dinosaur
-- **Tomatoboy** - A playful tomato character  
-- **Pigpig** - An adorable pig companion
-
-Access via: Menu Bar → Select Character
-
-### 🎮 Control Modes
-
-#### Default Mode
-- Dinoki roams autonomously with AI-driven behavior
-- Makes random decisions and movements
-- Reacts to environment and time of day
-
-#### Control Mode ⌨️
-- **Hotkey**: ⌘⇧K (customizable)
-- Take manual control using arrow keys:
-  - **←→** Move left/right
-  - **↑** Jump
-  - **↓** Sit down
-- Character becomes your controllable pet
-
-#### Character Mode (Experimental) 🤖
-- **Premium Feature** - AI-powered autonomous behavior
-- Dinoki acts independently with personality
-- Responds to interactions with custom behavior
-- Experimental feature for research purposes
-
-### ✨ Personality Customization (Premium)
-Customize how Dinoki behaves in Character Mode:
-
-#### General Behavior
-- Define Dinoki's core personality traits
-- Set mood tendencies and behavioral patterns
-- Customize reactions to different situations
-
-#### User Interactions
-- Configure responses to clicks and drags
-- Set double-click behavior
-- Define interaction acknowledgments
-
-Access via: Menu Bar → Character Mode Settings → Customize Personality...
-
-### ⌨️ Hotkey Customization
-Customize all keyboard shortcuts:
-- **Show/Hide Character** (Default: ⌘⇧D)
-- **Open Chat** (Default: ⌘⇧C)  
-- **Reset Chat** (Default: ⌘⇧R)
-- **Control Mode** (Default: ⌘⇧K)
-
-Access via: Menu Bar → Change Hotkeys... or ⌘,
+**Control**  
+- Character Tool — UI manipulation and personality
 
 ---
 
-## 💡 Pro Tips
-
-1. **Combine Tools**: Chain tools for complex tasks
-2. **Agent Automation**: Let tools run periodically
-3. **Error Handling**: Tools report detailed errors
-4. **Performance**: Some tools are faster than others
-5. **Rate Limits**: Be mindful of API limits
-
----
-
-*Learn how to use these tools effectively in [Chat Mode](https://claude.ai/chat/Chat-Mode) or set up automation with [Agent Mode](https://claude.ai/chat/Agent-Mode).* 
+_Use these tools in Chat Mode for interactive tasks, or Agent Mode for automated workflows._
